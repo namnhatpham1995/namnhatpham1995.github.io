@@ -585,7 +585,7 @@ export const en: CvContent = {
       },
       {
         name: "German",
-        level: "Intermediate (B1)"
+        level: "Upper intermediate (B2)"
       }
     ]
   },
