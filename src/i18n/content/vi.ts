@@ -587,7 +587,7 @@ export const vi: CvContent = {
       },
       {
         name: "Tiếng Đức",
-        level: "Trung cấp (B1)"
+        level: "Trung cấp cao (B2)" // TODO: native review
       }
     ]
   },

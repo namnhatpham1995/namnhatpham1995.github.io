@@ -587,7 +587,7 @@ export const de: CvContent = {
       },
       {
         name: "Deutsch",
-        level: "Mittelstufe (B1)"
+        level: "Gute Mittelstufe (B2)" // TODO: native review
       }
     ]
   },
