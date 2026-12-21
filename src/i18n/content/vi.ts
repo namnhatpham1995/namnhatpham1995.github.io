@@ -141,7 +141,13 @@ export const vi: CvContent = {
           "Angular",
           "Tailwind CSS",
           "TanStack Query",
-          "Flask"
+          "Flask",
+          "FastAPI",
+          "Hono",
+          "Drizzle ORM",
+          "Better Auth",
+          "Google ADK",
+          "Tích hợp LLM" // TODO: native review
         ]
       },
       {
@@ -161,6 +167,8 @@ export const vi: CvContent = {
           "Mockito",
           "Testcontainers",
           "Cypress",
+          "Vitest",
+          "Playwright",
           "Kiểm thử Python"
         ]
       },
@@ -226,6 +234,9 @@ export const vi: CvContent = {
           "Cùng đồng nghiệp thống nhất yêu cầu B2B, schema và API; sửa lỗi tích hợp Angular sau thay đổi backend.",
           "Tự động tạo tài liệu Swagger/OpenAPI mỗi lần build; viết mô phỏng Python cho kiểm thử áp lực và tích hợp.",
           "Kiểm tra tích hợp microservice với Cumulocity và chuẩn bị demo cho khách hàng doanh nghiệp.",
+          "Mở rộng và ổn định bộ kiểm thử tích hợp Cypress trong quá trình chuyển đổi của nhóm, chẩn đoán các ca kiểm thử lỗi.", // TODO: native review
+          "Thiết kế và duy trì pipeline CI/CD bằng GitHub Actions cho kiểm thử, phát hành và triển khai tự động.", // TODO: native review
+          "Xây dựng system instruction và skill riêng cho AI coding agent để mã nhất quán hơn và bám sát tiêu chuẩn kiến trúc của nhóm.", // TODO: native review
           "Dùng GitHub Copilot và Claude Code để phân tích, lập trình, gỡ lỗi và kiểm thử."
         ],
         emphasis: [
@@ -367,15 +378,20 @@ export const vi: CvContent = {
           "Tài khoản, ngân sách, giao dịch và phân tích; xác thực JWT với refresh token luân phiên.",
           "Thiết kế kiến trúc, định hướng sản phẩm và điều phối Claude Code triển khai theo bounded context.",
           "PostgreSQL tách dữ liệu theo người dùng, Flyway quản lý schema, hỗ trợ giao dịch định kỳ.",
-          "Biểu đồ Recharts, kiểm thử JUnit 5/Mockito, Docker Compose và CI/CD qua GitHub Actions."
+          "Kho biên lai và sao kê: MongoDB/GridFS lưu tài liệu tải lên, PostgreSQL vẫn là hệ thống ghi nhận tài chính chính thức; nhập CSV/OFX không tạo bản ghi trùng.", // TODO: native review
+          "Personal access token có phạm vi, chính sách endpoint mặc định từ chối, giới hạn tốc độ bằng Bucket4j, nhật ký kiểm toán bền vững và MCP server cho client AI/API.", // TODO: native review
+          "Biểu đồ Recharts, kiểm thử JUnit 5/Mockito/Testcontainers, Docker Compose và CI/CD qua GitHub Actions."
         ],
         tech: [
           "Java 21",
           "Spring Boot 3",
           "PostgreSQL",
+          "MongoDB",
+          "Redis",
           "Next.js",
           "TypeScript",
           "Flyway",
+          "Testcontainers",
           "Docker",
           "GitHub Actions"
         ],
@@ -473,6 +489,7 @@ export const vi: CvContent = {
           "Flask",
           "Docker",
           "MySQL",
+          "PHP",
           "Werkzeug",
           "Gunicorn",
           "HTML",

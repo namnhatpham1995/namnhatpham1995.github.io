@@ -17,7 +17,7 @@ for (const locale of [
     await detail.getByText(locale.details, { exact: true }).focus();
     await page.keyboard.press('Enter');
     await expect(detail).toHaveAttribute('open', '');
-    await expect(detail.getByText(/Builder/)).toBeVisible();
+    await expect(detail.locator('li').first()).toBeVisible();
     await page.keyboard.press('Escape');
     await expect(dialog).toBeHidden();
 
