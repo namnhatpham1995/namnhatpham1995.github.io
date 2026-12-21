@@ -141,7 +141,13 @@ export const en: CvContent = {
           "Angular",
           "Tailwind CSS",
           "TanStack Query",
-          "Flask"
+          "Flask",
+          "FastAPI",
+          "Hono",
+          "Drizzle ORM",
+          "Better Auth",
+          "Google ADK",
+          "LLM integration"
         ]
       },
       {
@@ -161,6 +167,8 @@ export const en: CvContent = {
           "Mockito",
           "Testcontainers",
           "Cypress",
+          "Vitest",
+          "Playwright",
           "Python testing"
         ]
       },
@@ -225,6 +233,9 @@ export const en: CvContent = {
           "Agreed B2B requirements and schema/API changes with senior teammates; fixed Angular integration after backend changes.",
           "Generated Swagger/OpenAPI documentation on each build and wrote Python simulations for stress and integration tests.",
           "Verified microservice integration with Cumulocity and prepared demos for business customers.",
+          "Expanded and stabilized the Cypress integration test suite during the team's migration, diagnosing failing cases.",
+          "Designed and maintained GitHub Actions CI/CD pipelines for automated testing, release, and deployment.",
+          "Engineered system instructions and custom skills for AI coding agents to improve code consistency and adherence to team architecture standards.",
           "Used GitHub Copilot and Claude Code for analysis, coding, debugging, and testing."
         ],
         emphasis: [
@@ -365,15 +376,20 @@ export const en: CvContent = {
           "Accounts, budgets, transactions, and analytics; JWT authentication with rotating refresh tokens.",
           "Architect and product owner; directed Claude Code implementation across accounts, transactions, budgets, and analytics.",
           "PostgreSQL with per-user data isolation, Flyway migrations, and recurring-transaction scheduling.",
-          "Recharts dashboards, JUnit 5/Mockito tests, Docker Compose, and GitHub Actions CI/CD."
+          "Receipt and statement vault: MongoDB/GridFS stores uploaded documents while PostgreSQL stays the financial system of record; CSV/OFX statement import is duplicate-safe.",
+          "Scoped personal access tokens with deny-by-default endpoint policy, Bucket4j rate limiting, durable audit logging, and an MCP server for AI/API clients.",
+          "Recharts dashboards, JUnit 5/Mockito/Testcontainers tests, Docker Compose, and GitHub Actions CI/CD."
         ],
         tech: [
           "Java 21",
           "Spring Boot 3",
           "PostgreSQL",
+          "MongoDB",
+          "Redis",
           "Next.js",
           "TypeScript",
           "Flyway",
+          "Testcontainers",
           "Docker",
           "GitHub Actions"
         ],
@@ -471,6 +487,7 @@ export const en: CvContent = {
           "Flask",
           "Docker",
           "MySQL",
+          "PHP",
           "Werkzeug",
           "Gunicorn",
           "HTML",

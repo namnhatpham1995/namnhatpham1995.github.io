@@ -141,7 +141,13 @@ export const de: CvContent = {
           "Angular",
           "Tailwind CSS",
           "TanStack Query",
-          "Flask"
+          "Flask",
+          "FastAPI",
+          "Hono",
+          "Drizzle ORM",
+          "Better Auth",
+          "Google ADK",
+          "LLM-Integration" // TODO: native review
         ]
       },
       {
@@ -161,6 +167,8 @@ export const de: CvContent = {
           "Mockito",
           "Testcontainers",
           "Cypress",
+          "Vitest",
+          "Playwright",
           "Python-Tests"
         ]
       },
@@ -226,6 +234,9 @@ export const de: CvContent = {
           "B2B-Anforderungen sowie Schema- und API-Änderungen mit erfahrenen Kollegen abgestimmt; Integrationsfehler im Angular-Frontend behoben.",
           "Swagger/OpenAPI-Dokumentation bei jedem Build erzeugt und Python-Simulationen für Stress- und Integrationstests geschrieben.",
           "Zusammenspiel der Microservices mit Cumulocity geprüft und Demos für Geschäftskunden vorbereitet.",
+          "Cypress-Integrationstests während der Migration des Teams erweitert und stabilisiert, fehlschlagende Fälle analysiert.", // TODO: native review
+          "GitHub-Actions-CI/CD-Pipelines für automatisierte Tests, Releases und Deployments entworfen und gepflegt.", // TODO: native review
+          "Systemanweisungen und eigene Skills für KI-Coding-Agenten entwickelt, für konsistenteren Code und mehr Übereinstimmung mit den Architekturvorgaben des Teams.", // TODO: native review
           "GitHub Copilot und Claude Code für Analyse, Implementierung, Fehlersuche und Tests genutzt."
         ],
         emphasis: [
@@ -367,15 +378,20 @@ export const de: CvContent = {
           "Konten, Budgets, Transaktionen und Auswertungen; JWT-Authentifizierung mit rotierenden Refresh-Tokens.",
           "Architektur und Produktverantwortung übernommen; Umsetzung mit Claude Code entlang der Bounded Contexts gesteuert.",
           "PostgreSQL mit Datentrennung pro Benutzer, Flyway-Migrationen und Planung wiederkehrender Transaktionen.",
-          "Recharts-Dashboards, Tests mit JUnit 5/Mockito, Docker Compose und GitHub-Actions-CI/CD."
+          "Beleg- und Kontoauszugs-Tresor: MongoDB/GridFS speichert hochgeladene Dokumente, PostgreSQL bleibt das führende System für Finanzdaten; CSV/OFX-Import ist duplikatsicher.", // TODO: native review
+          "Eingeschränkte persönliche Zugriffstokens mit Deny-by-default-Endpunktrichtlinie, Rate Limiting mit Bucket4j, dauerhaftes Audit-Logging und ein MCP-Server für KI-/API-Clients.", // TODO: native review
+          "Recharts-Dashboards, Tests mit JUnit 5/Mockito/Testcontainers, Docker Compose und GitHub-Actions-CI/CD."
         ],
         tech: [
           "Java 21",
           "Spring Boot 3",
           "PostgreSQL",
+          "MongoDB",
+          "Redis",
           "Next.js",
           "TypeScript",
           "Flyway",
+          "Testcontainers",
           "Docker",
           "GitHub Actions"
         ],
@@ -473,6 +489,7 @@ export const de: CvContent = {
           "Flask",
           "Docker",
           "MySQL",
+          "PHP",
           "Werkzeug",
           "Gunicorn",
           "HTML",
